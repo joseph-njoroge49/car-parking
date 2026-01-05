@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background:white;
+    margin: 0;
+    background-image: url("/home/jose/Downloads/car.png");
+
+.navbar {
+    background: #34495e;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+border:solid;
+height:auto;
+width:50%;
+    
+}
+
+h1, h2 {
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #2ecc71;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #27ae60;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    margin: 10px 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #2980b9;
+}
+
+.error {
+    color: #e74c3c;
+}
+
+.info {
+    color: #2c3e50;
+}
+
+    
+}   
